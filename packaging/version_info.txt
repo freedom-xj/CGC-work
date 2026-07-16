@@ -1,0 +1,30 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(0, 1, 0, 0),
+    prodvers=(0, 1, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        '080404B0',
+        [
+          StringStruct('CompanyName', 'LocalSCADA'),
+          StringStruct('FileDescription', 'SCADA 本地数据查看器'),
+          StringStruct('FileVersion', '0.1.0'),
+          StringStruct('InternalName', 'SCADAViewer'),
+          StringStruct('LegalCopyright', 'Copyright (c) 2026'),
+          StringStruct('OriginalFilename', 'SCADA本地数据查看器_v0.1.0.exe'),
+          StringStruct('ProductName', 'SCADA 本地数据查看器'),
+          StringStruct('ProductVersion', '0.1.0')
+        ]
+      )
+    ]),
+    VarFileInfo([VarStruct('Translation', [2052, 1200])])
+  ]
+)
