@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vendor/
+.build-env/
+.build-tools/
+.scada-cache/
+dist/
+build/
+release/
+*.spec
